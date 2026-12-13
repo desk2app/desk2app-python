@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "desk2app"
+version = "1.0.0"
+description = "Server-side Python SDK for desk2app: iPhone push notifications that open the right page of your web app, and Face ID approvals for AI agents and automations."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "DIGEO", email = "info@digeo.nl" }]
+keywords = ["push notifications", "iphone", "ios", "face id", "approval", "human-in-the-loop", "ai agents", "deep links", "webhook", "django", "flask", "fastapi"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Typing :: Typed", "Topic :: Communications"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://desk2app.com"
+Documentation = "https://desk2app.com/docs/quickstart"
+Source = "https://github.com/desk2app/desk2app-python"
+Changelog = "https://desk2app.com/changelog"
