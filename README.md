@@ -59,3 +59,11 @@ Errors raise `Desk2AppError` with `status`, `code` and `message`. Keep the API k
 [Quickstart](https://desk2app.com/docs/quickstart) · [FastAPI guide](https://desk2app.com/docs/send-with-fastapi) · [Django guide](https://desk2app.com/docs/send-with-django) · [Flask guide](https://desk2app.com/docs/send-with-flask) · [REST API](https://desk2app.com/openapi.json)
 
 Made by [DIGEO](https://digeo.nl). MIT licence.
+
+## Questions people ask
+
+- [Human-in-the-loop approval for LangGraph](https://desk2app.com/answers/langgraph-human-in-the-loop-phone)
+- [Approve an AI agent's actions from your phone](https://desk2app.com/answers/approve-ai-agent-actions-from-phone)
+- [Phone alert when a cron job fails](https://desk2app.com/answers/cron-job-failure-phone-alert)
+- [What push notification services cost in 2026](https://desk2app.com/answers/push-notification-service-pricing)
+
